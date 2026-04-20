@@ -109,7 +109,7 @@ function App() {
   alignItems: "center",
   justifyContent: "center",
   paddingTop: gameStarted ? "0" : "40px",
-  backgroundImage: "linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('./images/tree-texture-mirror.png'), url('./images/tree-texture.png')",
+  backgroundImage: "linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('../images/tree-texture-mirror.png'), url('../images/tree-texture.png')",
   backgroundSize: "100% 100%, 50% 100%, 50% 100%",
   backgroundPosition: "center center, left top, right top",
   backgroundRepeat: "no-repeat, no-repeat, no-repeat",
